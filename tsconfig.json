@@ -1,0 +1,29 @@
+{
+  "extends": "@react-native/typescript-config",
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/node_modules", "**/Pods"],
+  "compilerOptions": {
+    "jsx": "react-native",
+    "baseUrl": ".",
+    "paths": {
+      "@assets/*": ["src/assets/*"],
+      "@api/*": ["src/api/*"],
+      "@screens/*": ["src/screens/*"],
+      "@services/*": ["src/services/*"],
+      "@navigation/*": ["src/navigation/*"],
+      "@stores/*": ["src/stores/*"],
+      "@utils/*": ["src/utils/*"],
+      "@components/*": ["src/components/*"],
+      "@lib/*": ["src/lib/*"],
+
+      "@assets": ["src/assets"],
+      "@screens": ["src/screens"],
+      "@services": ["src/services"],
+      "@navigation": ["src/navigation"],
+      "@stores": ["src/stores"],
+      "@utils": ["src/utils"],
+      "@components": ["src/components"],
+      "@lib": ["src/lib"]
+    }
+  }
+}

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Vudaco</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<false/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>$(APP_NAME)  uses Apple Music access to enhance audio-related features.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>$(APP_NAME) Cần truy cập vào máy ảnh của bạn để bạn có thể thay đổi ảnh đại diện hoặc sử dụng một số tính năng của ứng dụng.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>$(APP_NAME) Việc này sẽ giúp bạn tìm kiếm các tiện ích quanh bạn, đảm bảo an toàn cho cuộc gọi.</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>$(APP_NAME) Việc này sẽ giúp bạn tìm kiếm các tiện ích quanh bạn, đảm bảo an toàn cho cuộc gọi.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>$(APP_NAME) Việc này sẽ giúp bạn tìm kiếm các tiện ích quanh bạn, đảm bảo an toàn cho cuộc gọi.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>$(APP_NAME) Việc này sẽ giúp bạn tìm kiếm các tiện ích quanh bạn, đảm bảo an toàn cho cuộc gọi.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>$(APP_NAME) cần quyền truy cập microphone để gửi tin nhắn âm thanh.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>$(APP_NAME) Muốn lưu ảnh hoặc video từ ứng dụng vào thư viện của bạn</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>$(APP_NAME) Cần truy cập vào thư viện ảnh của bạn để bạn có thể thay đổi ảnh đại diện hoặc sử dụng một số tính năng của ứng dụng.</string>
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>INSendMessageIntent</string>
+	</array>
+	<key>RCTNewArchEnabled</key>
+	<true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>AntDesign.ttf</string>
+		<string>Entypo.ttf</string>
+		<string>EvilIcons.ttf</string>
+		<string>Feather.ttf</string>
+		<string>FontAwesome.ttf</string>
+		<string>FontAwesome5_Brands.ttf</string>
+		<string>FontAwesome5_Regular.ttf</string>
+		<string>FontAwesome5_Solid.ttf</string>
+		<string>Fontisto.ttf</string>
+		<string>Foundation.ttf</string>
+		<string>Ionicons.ttf</string>
+		<string>MaterialCommunityIcons.ttf</string>
+		<string>MaterialIcons.ttf</string>
+		<string>Octicons.ttf</string>
+		<string>SimpleLineIcons.ttf</string>
+		<string>Zocial.ttf</string>
+		<string>Linearicons.ttf</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+	</array>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+</dict>
+</plist>

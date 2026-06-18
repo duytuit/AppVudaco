@@ -1,0 +1,125 @@
+export interface Root {
+    status: boolean
+    message: string
+    data: GetDetailTrip
+}
+
+export interface GetDetailTrip {
+    id: number
+    billId: any
+    supplierBillId: any
+    vehicleId: any
+    customerDetailId: number
+    supplierDetailId: any
+    employeeStaffId: any
+    employeeDriverId: any
+    fileInfoId: number
+    storageId: number
+    type: number
+    serviceId: any
+    serviceDetail: any
+    dispatchCode: string
+    name: string
+    serviceDate: string
+    accountingDate: string
+    purchaseAccountingDate: any
+    purchasePrice: number
+    price: number
+    vat: number
+    purchaseVat: number
+    purchaseCom: number
+    priceCom: number
+    driverFee: any
+    mealFee: any
+    ticketFee: any
+    overnightFee: any
+    penaltyFee: any
+    goodsFee: any
+    deliveryPoint: any
+    status: number
+    purchaseStatus: number
+    serviceStatus: number
+    driverStatus: number
+    data: any
+    transportationCost: string
+    note: any
+    purchaseNote: any
+    bill: any
+    purchaseBill: any
+    linkBill: any
+    codeBill: any
+    customerVehicleType: any
+    supplierVehicleType: any
+    approvedByUser: any
+    approvalTime: any
+    vehicleNumber: any
+    cusBill: any
+    cusBillDate: any
+    supBill: any
+    supBillDate: any
+    createdBy: number
+    updatedBy: number
+    deletedBy: any
+    deletedAt: any
+    createdAt: string
+    updatedAt: string
+    fileInfo: FileInfo
+    receipt: any
+    customerDetail: CustomerDetail
+    supplierDetail: any
+}
+
+export interface FileInfo {
+    id: number
+    customerDetailId: number
+    storageId: number
+    accountingDate: string
+    ngayKeoCont: any
+    ngayHetHan: any
+    fileNumber: string
+    declaration: string
+    bill: string
+    quantity: string
+    containerCode: any
+    sales: string
+    type: number
+    feature: number
+    declarationQuantity: number
+    declarationType: number
+    business: number
+    occurrence: number
+    note: any
+    receiptId: any
+    createdBy: number
+    updatedBy: number
+    deletedBy: any
+    deletedAt: any
+    createdAt: string
+    updatedAt: string
+    fileInfoDetails: any
+    debits: any
+}
+
+export interface CustomerDetail {
+    id: number
+    code: any
+    name: string
+    address: string
+    taxCode: string
+    phone: string
+    email: any
+    bankAccount: any
+    allowedDebtDays: any
+    maxDebt: any
+    note: any
+    storageId: number
+    userId: number
+    abbreviation: string
+    createdBy: number
+    updatedBy: number
+    deletedBy: any
+    deletedAt: any
+    createdAt: string
+    updatedAt: string
+    partnerDetails: any
+}

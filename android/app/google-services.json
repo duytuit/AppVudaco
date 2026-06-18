@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "407568787442",
+    "firebase_url": "https://appvudaco-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "appvudaco",
+    "storage_bucket": "appvudaco.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407568787442:android:6fb76646545d2979f86d6b",
+        "android_client_info": {
+          "package_name": "com.logistic.vudaco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI-tLpsI1bjkeS1qKaTn_t5QwT2dVyrh4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407568787442:android:5d138e041383d88bf86d6b",
+        "android_client_info": {
+          "package_name": "com.logistics.vudaco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI-tLpsI1bjkeS1qKaTn_t5QwT2dVyrh4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
